@@ -81,6 +81,7 @@ The `asdf` core provides a [security policy](https://github.com/asdf-vm/asdf/sec
 | aria2                         | [asdf-community/asdf-aria2](https://github.com/asdf-community/asdf-aria2)                                         |
 | asciidoctorj                  | [gliwka/asdf-asciidoctorj](https://github.com/gliwka/asdf-asciidoctorj)                                           |
 | asdf-plugin-manager           | [asdf-community/asdf-plugin-manager](https://github.com/asdf-community/asdf-plugin-manager)                       |
+| asdf-subctl                   | [jrand0m/asdf-subctl](https://github.com/jrand0m/asdf-subctl)                                                     |
 | assh                          | [zekker6/asdf-assh](https://github.com/zekker6/asdf-assh)                                                         |
 | atlas                         | [pbr0ck3r/asdf-atlas](https://github.com/pbr0ck3r/asdf-atlas)                                                     |
 | atmos                         | [cloudposse/atmos](https://github.com/cloudposse/asdf-atmos)                                                      |
